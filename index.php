@@ -39,6 +39,7 @@ $workshops = get_workshops();
                 </tbody>
             </table>
         </div>
+        <p class="fw-bold mt-2">Jumlah Yuran: <?= format_ringgit(total_fee($workshops)) ?></p>
     </main>
 </body>
 
